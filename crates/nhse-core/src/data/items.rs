@@ -257,29 +257,29 @@ pub fn max_stack(id: u16) -> Option<u16> {
     }
     let name = crate::data::tables::enum_name("ItemKind", kind as i64)?;
     Some(match name {
-        "Kind_CookingMaterial" | "Kind_CraftRemake" | "Kind_Fence" | "Kind_WeedLight" => 50,
+        "Kind_CookingMaterial" | "Kind_CraftRemake" | "Kind_Fence" | "Kind_WeedLight" => 254,
         "Kind_PartyPopper"
         | "Kind_BlowBubble"
         | "Kind_FierworkHand"
-        | "Kind_TreeSeedling"
-        | "Kind_BushSeedling"
-        | "Kind_VegeSeedling"
-        | "Kind_Vegetable"
-        | "Kind_FlowerSeed"
-        | "Kind_Flower"
-        | "Kind_Fruit"
-        | "Kind_Mushroom"
+        | "Kind_TreeSeedling" => 254,
+        | "Kind_BushSeedling" => 254,
+        | "Kind_VegeSeedling" => 254,
+        | "Kind_Vegetable" => 254,
+        | "Kind_FlowerSeed" => 254,
+        | "Kind_Flower" => 254,
+        | "Kind_Fruit" => 254,
+        | "Kind_Mushroom" => 254,
         | "Kind_Turnip"
-        | "Kind_FishBait"
-        | "Kind_PitFallSeed"
-        | "Kind_Medicine"
-        | "Kind_Honeycomb"
-        | "Kind_SnowCrystal"
-        | "Kind_AutumnLeaf"
-        | "Kind_Sakurapetal"
+        | "Kind_FishBait" => 254,
+        | "Kind_PitFallSeed" => 254,
+        | "Kind_Medicine" => 254,
+        | "Kind_Honeycomb" => 254,
+        | "Kind_SnowCrystal" => 254,
+        | "Kind_AutumnLeaf" => 254,
+        | "Kind_Sakurapetal" => 254,
         | "Kind_XmasDeco"
-        | "Kind_StarPiece"
-        | "Kind_ShellDrift"
+        | "Kind_StarPiece" => 254,
+        | "Kind_ShellDrift" => 254,
         | "Kind_WrappingPaper"
         | "Kind_Otoshidama"
         | "Kind_Money"
@@ -287,12 +287,17 @@ pub fn max_stack(id: u16) -> Option<u16> {
         | "Kind_JohnnyQuest"
         | "Kind_JohnnyQuestDust"
         | "Kind_PirateQuest"
-        | "Kind_TailorTicket"
-        | "Kind_MilePlaneTicket"
-        | "Kind_SouvenirChocolate" => 10,
-        "Kind_Weed" => 99,
+        | "Kind_TailorTicket" => 254,
+        | "Kind_MilePlaneTicket" => 254,
+        | "Kind_SouvenirChocolate" => 254,
+        | "Kind_Trash" => 254,
+        | "Kind_Insect" => 254,
+        | "Kind_Fish" => 254,
+        | "Kind_DiveFish" => 254,
+        | "Kind_ShellFish" => 254,
+        "Kind_Weed" => 254,
         "Kind_CraftMaterial" | "Kind_Ore" | "Kind_EasterEgg" | "Kind_LoveCrystal"
-        | "Kind_Candy" | "Kind_Vine" => 30,
+        | "Kind_Candy" | "Kind_Vine" => 254,
         "Kind_YutaroWisp" | "Kind_RollanTicket" => 5,
         "Kind_Feather" => 3,
         "Unknown" => return None,
@@ -371,11 +376,6 @@ const KNOWN_SINGLE: &[&str] = &[
     "Kind_FlowerBud",
     "Kind_TurnipExpired",
     "Kind_CraftPhoneCase",
-    "Kind_Trash",
-    "Kind_Insect",
-    "Kind_Fish",
-    "Kind_DiveFish",
-    "Kind_ShellFish",
     "Kind_FishToy",
     "Kind_InsectToy",
     "Kind_Fossil",
