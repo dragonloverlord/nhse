@@ -2504,11 +2504,11 @@ stone
 
 
 gold nugget
-
-
-
-
-
+silver nugget
+ruby
+sapphire
+emerald
+amethyst
 iron nugget
 
 customization kit
