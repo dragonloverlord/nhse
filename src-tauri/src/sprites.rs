@@ -85,7 +85,7 @@ pub fn image_pack_stamp(img_dir: &Path) -> u64 {
 }
 
 pub const IMAGE_PACK_URL: &str =
-    "https://github.com/berichan/NHSE-USB/releases/download/0.01/raw.zip";
+    "https://raw.githubusercontent.com/dragonloverlord/nhse/refs/heads/master/images/raw.zip";
 
 /// Downloads and extracts the community item image pack into `img_dir`.
 pub fn download_image_pack(
