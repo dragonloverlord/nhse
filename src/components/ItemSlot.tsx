@@ -56,13 +56,13 @@ export function isStackable(gd: { kind_names: string[]; kinds: number[] }, id: n
 }
 
 export const STACK_MAX: Record<string, number> = {
-  Kind_CookingMaterial: 50, Kind_CraftRemake: 50, Kind_Fence: 50, Kind_WeedLight: 50, Kind_Weed: 99,
-  Kind_CraftMaterial: 30, Kind_Ore: 30, Kind_EasterEgg: 30, Kind_LoveCrystal: 30, Kind_Candy: 30, Kind_Vine: 30,
-  Kind_YutaroWisp: 5, Kind_RollanTicket: 5, Kind_Feather: 3,
+  Kind_CookingMaterial: 254, Kind_CraftRemake: 254, Kind_Fence: 254, Kind_WeedLight: 254, Kind_Weed: 254,
+  Kind_CraftMaterial: 254, Kind_Ore: 254, Kind_EasterEgg: 254, Kind_LoveCrystal: 254, Kind_Candy: 254, Kind_Vine: 254,
+  Kind_YutaroWisp: 5, Kind_RollanTicket: 254, Kind_Feather: 3,
 };
 for (const k of ["Kind_PartyPopper", "Kind_BlowBubble", "Kind_FierworkHand", "Kind_TreeSeedling", "Kind_BushSeedling", "Kind_VegeSeedling",
   "Kind_Vegetable", "Kind_FlowerSeed", "Kind_Flower", "Kind_Fruit", "Kind_Mushroom", "Kind_Turnip", "Kind_FishBait", "Kind_PitFallSeed",
   "Kind_Medicine", "Kind_Honeycomb", "Kind_SnowCrystal", "Kind_AutumnLeaf", "Kind_Sakurapetal", "Kind_XmasDeco", "Kind_StarPiece",
   "Kind_ShellDrift", "Kind_WrappingPaper", "Kind_Otoshidama", "Kind_Money", "Kind_BdayCupcake", "Kind_JohnnyQuest", "Kind_JohnnyQuestDust",
-  "Kind_PirateQuest", "Kind_TailorTicket", "Kind_MilePlaneTicket", "Kind_SouvenirChocolate"]) STACK_MAX[k] = 10;
+  "Kind_PirateQuest", "Kind_TailorTicket", "Kind_MilePlaneTicket", "Kind_SouvenirChocolate", "Kind_Bottoms_Long", "Kind_Trash", "Kind_Insect", "Kind_Fish", "Kind_DiveFish", "Kind_ShellFish", "Bottoms_Long"]) STACK_MAX[k] = 254;
 const STACKABLE = new Set(Object.keys(STACK_MAX));

@@ -92,7 +92,6 @@ pub fn kinds() -> &'static Kinds {
         picture_fake: k("Kind_PictureFake"),
         sculpture_fake: k("Kind_SculptureFake"),
         clothing: [
-            "Bottoms_Long",
             "Bottoms_Middle",
             "Bottoms_Short",
             "Onepiece_Dress",
@@ -290,6 +289,8 @@ pub fn max_stack(id: u16) -> Option<u16> {
         | "Kind_TailorTicket" => 254,
         | "Kind_MilePlaneTicket" => 254,
         | "Kind_SouvenirChocolate" => 254,
+        | "Kind_Bottoms_Long" => 254,
+        | "Bottoms_Long" => 254,
         | "Kind_Trash" => 254,
         | "Kind_Insect" => 254,
         | "Kind_Fish" => 254,
