@@ -54,10 +54,10 @@ pub fn item_png(img_dir: &Path, id: u16, variant: u16) -> Vec<u8> {
 pub fn menu_icon_png(id: u16) -> Vec<u8> {
     let icon = item_menu_icon(id);
     let name = enum_name("ItemMenuIconType", icon as i64).unwrap_or("Leaf");
-    let file = if name == "Leaf" {
-        "Leaf1".to_string()
-    } else {
-        name.to_string()
+    let file = match id {
+        2024..=2028 | 2506..=2510 | 2520..=2531 => format!("{id:05}_0"),
+        _ if name == "Leaf" => "Leaf1".to_string(),
+        _ => name.to_string(),
     };
     embedded(&format!("MenuIcon/{file}.png"))
         .or_else(|| embedded("Misc/leaf.png"))
@@ -85,7 +85,7 @@ pub fn image_pack_stamp(img_dir: &Path) -> u64 {
 }
 
 pub const IMAGE_PACK_URL: &str =
-    "https://raw.githubusercontent.com/dragonloverlord/nhse/refs/heads/master/images/raw.zip";
+    "https://github.com/berichan/NHSE-USB/releases/download/0.01/raw.zip";
 
 /// Downloads and extracts the community item image pack into `img_dir`.
 pub fn download_image_pack(

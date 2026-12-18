@@ -2024,11 +2024,11 @@ director's chair
 
 
 
-
-
-
-
-
+sturdy fishing rod
+sturdy net
+sturdy shovel
+sturdy watering can
+sturdy axe
 
 
 
@@ -2516,6 +2516,8 @@ customization kit
 
 
 
+
+
 Durian
 Persimmon
 Banana
@@ -2528,8 +2530,6 @@ Perfect Peach
 Perfect Pear
 Perfect Cherry
 PerfectBamboo
-
-
 
 
 
